@@ -1,4 +1,4 @@
-# สวัสดีครับ ผม Fringezuki
+# สวัสดีครับ ผม Fringe
 
 <p align="center">
   <img src="assets/header-v7.svg" alt="Fringezuki" width="100%">
