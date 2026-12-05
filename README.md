@@ -1,5 +1,9 @@
 # สวัสดีครับ ผม Fringezuki
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=000000&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
+</p>
+
 ตอนนี้เรียนอยู่ ม.5 สายวิทย์-คณิต ห้อง SMTE ที่โรงเรียนวังใหญ่วิทยาคม จ.ขอนแก่นครับ
 
 เวลาว่างส่วนใหญ่หมดไปกับการเล่นเกมครับ เล่นบ่อยสุดก็ Minecraft ช่วงนี้ติด Cisco medeval RPG Ultimate , Dragonfye เป็นพิเศษเลย นอกนั้นก็หาอะไรทำไปเรื่อย ๆ ชอบลองเรียนภาษาเขียนโค้ดใหม่ ๆ เอามาทำเกม ทำแอปเล่นบ้าง แล้วก็คอยตามข่าวเทรนด์ภาษาว่าตอนนี้เขาใช้แบบไหน เปลี่ยนไปทางไหนกัน
@@ -21,6 +25,11 @@
 โค้ดต้นฉบับผมเก็บเป็นส่วนตัวไว้ครับ repo โชว์งานด้านบนจะมีแค่คำอธิบายกับภาพให้ดูแทน
 
 โปรเจกต์อื่นที่ปักหมุดไว้ในโปรไฟล์คือ [SciCode Nexus](https://github.com/azazuki-dz/scicode-nexus) ครับ
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=azazuki-dz&background=ffffff&border=e1e4e8&ring=000000&fire=000000&currStreakNum=000000&currStreakLabel=000000&sideLabels=24292f&sideNums=24292f&dates=57606a" height="165" alt="GitHub streak stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azazuki-dz&theme=github" height="165" alt="Languages by repo">
+</p>
 
 ---
 
