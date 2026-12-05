@@ -1,7 +1,7 @@
 # สวัสดีครับ ผม Fringezuki
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=000000&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=2f81f7&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
 </p>
 
 ตอนนี้เรียนอยู่ ม.5 สายวิทย์-คณิต ห้อง SMTE ที่โรงเรียนวังใหญ่วิทยาคม จ.ขอนแก่นครับ
@@ -27,10 +27,10 @@
 โปรเจกต์อื่นที่ปักหมุดไว้ในโปรไฟล์คือ [SciCode Nexus](https://github.com/azazuki-dz/scicode-nexus) ครับ
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azazuki-dz&theme=github" alt="GitHub profile details">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azazuki-dz&theme=github_dark" alt="GitHub profile details">
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azazuki-dz&theme=github" height="175" alt="Most productive time">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azazuki-dz&theme=github_dark" height="175" alt="Most productive time">
 </p>
 
 ---
