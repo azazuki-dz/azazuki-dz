@@ -1,11 +1,11 @@
 # สวัสดีครับ ผม Fringe
 
 <p align="center">
-  <img src="assets/header-v7.svg" alt="Fringezuki" width="100%">
+  <img src="assets/header-v8.svg" alt="Fringezuki" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=e8a04c&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=22d3ee&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
 </p>
 
 ตอนนี้เรียนอยู่ ม.5 สายวิทย์-คณิต ห้อง SMTE ที่โรงเรียนวังใหญ่วิทยาคม จ.ขอนแก่นครับ
@@ -31,15 +31,15 @@
 โปรเจกต์อื่นที่ปักหมุดไว้ในโปรไฟล์คือ [SciCode Nexus](https://github.com/azazuki-dz/scicode-nexus) ครับ
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=azazuki-dz&background=17181c&border=3a3d44&ring=e8a04c&fire=e8a04c&currStreakNum=ffffff&currStreakLabel=e8a04c&sideLabels=b8bcc4&sideNums=ffffff&dates=7d828c" height="165" alt="GitHub streak stats">
+  <img src="https://streak-stats.demolab.com/?user=azazuki-dz&background=04141a&border=22d3ee&ring=a3e635&fire=22d3ee&currStreakNum=ffffff&currStreakLabel=a3e635&sideLabels=b8e6dd&sideNums=ffffff&dates=67e8f9" height="165" alt="GitHub streak stats">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azazuki-dz&theme=github_dark" height="165" alt="Languages by repo">
 </p>
 <p align="center">
-  <img src="https://ghchart.rshah.org/d9903f/azazuki-dz" width="95%" alt="Contribution graph">
+  <img src="https://ghchart.rshah.org/a3e635/azazuki-dz" width="95%" alt="Contribution graph">
 </p>
 
 <p align="center">
-  <img src="assets/wave-v3.svg" alt="" width="100%">
+  <img src="assets/wave-v4.svg" alt="" width="100%">
 </p>
 
 ---
