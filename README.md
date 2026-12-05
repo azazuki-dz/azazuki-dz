@@ -27,10 +27,14 @@
 โปรเจกต์อื่นที่ปักหมุดไว้ในโปรไฟล์คือ [SciCode Nexus](https://github.com/azazuki-dz/scicode-nexus) ครับ
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=azazuki-dz&background=ffffff&border=e1e4e8&ring=000000&fire=000000&currStreakNum=000000&currStreakLabel=000000&sideLabels=24292f&sideNums=24292f&dates=57606a" height="165" alt="GitHub streak stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azazuki-dz&theme=github" height="165" alt="Languages by repo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azazuki-dz&theme=github" alt="GitHub profile details">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azazuki-dz&theme=github" height="175" alt="Most productive time">
 </p>
 
 ---
 
 ขอบคุณที่แวะเข้ามาดูครับ
+ขอบคุณสำหรับความเมตตาเล็ก ๆ น้อย ๆ ที่สนใจผลงานของผมครับ
+สนับสนุนได้ที่ https://ezdn.app/fringe
