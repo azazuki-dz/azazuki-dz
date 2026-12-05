@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 160" width="1600" height="160" preserveAspectRatio="none" role="img">
+<title>Colour Panel</title>
+<defs>
+<linearGradient id="panelGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="80" spreadMethod="repeat">
+<animate attributeName="x1" values="0;400" dur="7s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="400;800" dur="7s" repeatCount="indefinite"/>
+<stop offset="0" stop-color="#22d3ee">
+<animate attributeName="stop-color" values="#22d3ee;#818cf8;#e879f9;#facc15;#22d3ee" dur="12s" repeatCount="indefinite"/>
+</stop>
+<stop offset="0.33" stop-color="#a3e635">
+<animate attributeName="stop-color" values="#a3e635;#22d3ee;#818cf8;#e879f9;#a3e635" dur="12s" begin="-4s" repeatCount="indefinite"/>
+</stop>
+<stop offset="0.66" stop-color="#facc15">
+<animate attributeName="stop-color" values="#facc15;#a3e635;#22d3ee;#818cf8;#facc15" dur="12s" begin="-8s" repeatCount="indefinite"/>
+</stop>
+<stop offset="1" stop-color="#22d3ee">
+<animate attributeName="stop-color" values="#22d3ee;#818cf8;#e879f9;#facc15;#22d3ee" dur="12s" repeatCount="indefinite"/>
+</stop>
+</linearGradient>
+<clipPath id="panelClip"><rect x="0" y="0" width="1600" height="160" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#panelClip)">
+<rect x="0" y="0" width="1600" height="160" fill="url(#panelGrad)"/>
+</g>
+</svg>
