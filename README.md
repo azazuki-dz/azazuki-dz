@@ -1,7 +1,11 @@
 # สวัสดีครับ ผม Fringezuki
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=2f81f7&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
+  <img src="assets/header.png" alt="Fringezuki" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=767676&center=true&vCenter=true&width=600&lines=Building+FORMULA+LAB;Learning+to+code+games+and+apps;Writing+stories+in+my+free+time" alt="Building FORMULA LAB · Learning to code games and apps · Writing stories in my free time">
 </p>
 
 ตอนนี้เรียนอยู่ ม.5 สายวิทย์-คณิต ห้อง SMTE ที่โรงเรียนวังใหญ่วิทยาคม จ.ขอนแก่นครับ
@@ -27,10 +31,11 @@
 โปรเจกต์อื่นที่ปักหมุดไว้ในโปรไฟล์คือ [SciCode Nexus](https://github.com/azazuki-dz/scicode-nexus) ครับ
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azazuki-dz&theme=github_dark" alt="GitHub profile details">
+  <img src="https://streak-stats.demolab.com/?user=azazuki-dz&background=141414&border=3d3d3d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=d9d9d9&sideLabels=c9c9c9&sideNums=ffffff&dates=8a8a8a" height="165" alt="GitHub streak stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azazuki-dz&theme=github_dark" height="165" alt="Languages by repo">
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azazuki-dz&theme=github_dark" height="175" alt="Most productive time">
+  <img src="https://ghchart.rshah.org/999999/azazuki-dz" width="95%" alt="Contribution graph">
 </p>
 
 ---
