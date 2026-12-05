@@ -1,7 +1,7 @@
 # สวัสดีครับ ผม Fringezuki
 
 <p align="center">
-  <img src="assets/header.svg?v=3" alt="Fringezuki" width="100%">
+  <img src="assets/header-v4.svg" alt="Fringezuki" width="100%">
 </p>
 
 <p align="center">
@@ -36,6 +36,10 @@
 </p>
 <p align="center">
   <img src="https://ghchart.rshah.org/999999/azazuki-dz" width="95%" alt="Contribution graph">
+</p>
+
+<p align="center">
+  <img src="assets/wave.svg" alt="" width="100%">
 </p>
 
 ---
