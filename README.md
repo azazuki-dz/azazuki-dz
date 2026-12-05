@@ -1,7 +1,7 @@
 # สวัสดีครับ ผม Fringe
 
 <p align="center">
-  <img src="assets/header-v8.svg" alt="Fringezuki" width="100%">
+  <img src="assets/header-v9.svg" alt="Fringezuki" width="100%">
 </p>
 
 <p align="center">
