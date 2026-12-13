@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 64" width="1600" height="64" role="img" aria-labelledby="divTitle">
+<title id="divTitle">HUD divider</title>
+<defs>
+<linearGradient id="dLine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+<stop offset="0.2" stop-color="#164e63"/>
+<stop offset="0.5" stop-color="#22d3ee"/>
+<stop offset="0.8" stop-color="#164e63"/>
+<stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="dFade" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#000000"/>
+<stop offset="0.15" stop-color="#ffffff"/>
+<stop offset="0.85" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#000000"/>
+</linearGradient>
+<mask id="dMask"><rect width="1600" height="64" fill="url(#dFade)"/></mask>
+</defs>
+<g mask="url(#dMask)">
+  <line x1="0" y1="32" x2="1600" y2="32" stroke="url(#dLine)" stroke-width="1.5"/>
+  <g stroke="#164e63" stroke-width="1">
+    <line x1="520" y1="24" x2="520" y2="40"/>
+    <line x1="560" y1="27" x2="560" y2="37"/>
+    <line x1="1040" y1="24" x2="1040" y2="40"/>
+    <line x1="1080" y1="27" x2="1080" y2="37"/>
+  </g>
+  <circle cx="-10" cy="32" r="2.2" fill="#a3e635" opacity="0.9">
+    <animate attributeName="cx" values="-10;1610" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.05;0.95;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+</g>
+<g transform="translate(800 32)">
+  <rect x="-8" y="-8" width="16" height="16" fill="none" stroke="#22d3ee" stroke-width="1.5" transform="rotate(45)"/>
+  <rect x="-3.5" y="-3.5" width="7" height="7" fill="#a3e635" transform="rotate(45)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <circle r="26" fill="none" stroke="#164e63" stroke-width="1" stroke-dasharray="1 7">
+    <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+  </circle>
+</g>
+</svg>

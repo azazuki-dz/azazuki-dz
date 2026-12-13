@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 460" width="1600" height="460" role="img" aria-labelledby="hudTitle">
 <title id="hudTitle">Fringezuki // Obsidian Cyber HUD</title>
-<desc>Animated Obsidian Cyber HUD banner: dark grid, scanline sweep, glitch title and rotating HUD rings.</desc>
+<desc>Animated Obsidian Cyber HUD banner: dark grid, scanlines, radar sweep, glitch title and rotating HUD rings.</desc>
 <defs>
 <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#05070c"/>
@@ -28,6 +28,10 @@
 <stop offset="0" stop-color="#a3e635" stop-opacity="0.12"/>
 <stop offset="1" stop-color="#a3e635" stop-opacity="0"/>
 </radialGradient>
+<radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+<stop offset="0.55" stop-color="#05070c" stop-opacity="0"/>
+<stop offset="1" stop-color="#05070c" stop-opacity="0.6"/>
+</radialGradient>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
 <path d="M40 0H0V40" fill="none" stroke="#0a2130" stroke-width="1"/>
 </pattern>
@@ -35,6 +39,13 @@
 <path d="M10 0H0V10" fill="none" stroke="#071720" stroke-width="0.6"/>
 </pattern>
 <clipPath id="frame"><rect x="24" y="24" width="1552" height="412" rx="18"/></clipPath>
+<filter id="titleGlow" x="-20%" y="-40%" width="140%" height="180%">
+<feGaussianBlur stdDeviation="12"/>
+</filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.85  0 0 0 0 0.95  0.25 0.35 0.4 0 0"/>
+</filter>
 </defs>
 
 <rect width="1600" height="460" fill="url(#bgGrad)"/>
@@ -42,6 +53,7 @@
 <rect width="1600" height="460" fill="url(#gridFine)" opacity="0.5"/>
 <rect width="1600" height="460" fill="url(#glowC)"/>
 <rect width="1600" height="460" fill="url(#glowL)"/>
+<rect width="1600" height="460" fill="url(#vig)"/>
 
 <g clip-path="url(#frame)">
   <g opacity="0.35">
@@ -60,6 +72,9 @@
   </g>
   <rect x="0" y="-60" width="1600" height="60" fill="url(#scanGrad)">
     <animateTransform attributeName="transform" type="translate" values="0 0;0 520;0 0" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="430" width="1600" height="50" fill="url(#scanGrad)" opacity="0.3">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -500;0 0" dur="17s" repeatCount="indefinite"/>
   </rect>
 </g>
 
@@ -83,6 +98,7 @@
 <text x="110" y="150" font-family="Consolas, 'Courier New', monospace" font-size="26" letter-spacing="8" fill="#a3e635">OPERATOR<tspan fill="#22d3ee">://</tspan><tspan fill="#67e8f9">FRINGEZUKI</tspan></text>
 <rect x="110" y="168" width="420" height="2" fill="#164e63"/>
 
+<text x="110" y="300" font-family="Arial Black, Arial, sans-serif" font-size="138" font-weight="900" fill="#22d3ee" opacity="0.45" filter="url(#titleGlow)">FRINGEZUKI</text>
 <g>
   <text x="106" y="300" font-family="Arial Black, Arial, sans-serif" font-size="138" font-weight="900" fill="#22d3ee" opacity="0">FRINGEZUKI<animate attributeName="opacity" values="0;0;0.45;0;0.25;0;0" keyTimes="0;0.42;0.46;0.5;0.54;0.58;1" dur="7s" repeatCount="indefinite"/></text>
   <text x="114" y="300" font-family="Arial Black, Arial, sans-serif" font-size="138" font-weight="900" fill="#a3e635" opacity="0">FRINGEZUKI<animate attributeName="opacity" values="0;0;0.35;0;0.2;0;0" keyTimes="0;0.44;0.48;0.52;0.56;0.6;1" dur="7s" begin="-0.4s" repeatCount="indefinite"/></text>
@@ -99,7 +115,7 @@
   <rect x="660" y="396" width="176" height="32" rx="4" fill="#0a1a22" stroke="#164e63"/>
   <text x="680" y="417" fill="#a3e635">[ KHON KAEN ]</text>
   <rect x="848" y="396" width="112" height="32" rx="4" fill="#0a1a22" stroke="#164e63"/>
-  <text x="868" y="417" fill="#67e8f9">[ v10.0 ]</text>
+  <text x="868" y="417" fill="#67e8f9">[ v10.1 ]</text>
 </g>
 
 <g transform="translate(1370 272)">
@@ -107,6 +123,10 @@
   <circle r="120" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="2 16" opacity="0.75"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="26s" repeatCount="indefinite"/></circle>
   <circle r="88" fill="none" stroke="#a3e635" stroke-width="2" stroke-dasharray="34 12" opacity="0.65"><animateTransform attributeName="transform" type="rotate" values="360;0" dur="18s" repeatCount="indefinite"/></circle>
   <circle r="58" fill="none" stroke="#164e63" stroke-width="1"/>
+  <g opacity="0.55">
+    <path d="M0 0 L112 -16 A113 113 0 0 1 112 16 Z" fill="#22d3ee" opacity="0.10"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"/></path>
+    <line x1="0" y1="0" x2="112" y2="0" stroke="#22d3ee" stroke-width="2" opacity="0.7"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"/></line>
+  </g>
   <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.9"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="32s" repeatCount="indefinite"/></polygon>
   <text x="0" y="7" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="22" letter-spacing="2" fill="#a3e635">FRZ</text>
 </g>
@@ -119,4 +139,6 @@
   <rect x="1240" y="132" width="260" height="6" fill="#0a1a22"/>
   <rect x="1240" y="132" width="40" height="6" fill="#22d3ee"><animate attributeName="width" values="40;180;90;220;40" dur="11s" repeatCount="indefinite"/></rect>
 </g>
+
+<rect width="1600" height="460" filter="url(#grain)" opacity="0.22"/>
 </svg>
