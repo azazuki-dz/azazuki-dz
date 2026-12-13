@@ -100,7 +100,7 @@ I also write fiction in my spare time.
 ## 📊 `TELEMETRY` // สถิติ
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azazuki-dz&show_icons=true&include_all_commits=true&bg_color=05070c&title_color=22d3ee&text_color=c9d1d9&icon_color=a3e635&border_color=164e63&locale=en" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=azazuki-dz&show_icons=true&bg_color=05070c&title_color=22d3ee&text_color=c9d1d9&icon_color=a3e635&border_color=164e63&locale=en" height="165" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azazuki-dz&layout=compact&langs_count=8&bg_color=05070c&title_color=22d3ee&text_color=c9d1d9&border_color=164e63&locale=en" height="165" alt="Top languages">
 </p>
 
@@ -114,11 +114,8 @@ I also write fiction in my spare time.
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=azazuki-dz&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=7" width="95%" alt="GitHub trophies">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=azazuki-dz&bg_color=05070c&color=a3e635&line=22d3ee&point=e0fbff&area=true&area_color=0e7490&title_color=22d3ee&hide_border=true&custom_title=CONTRIBUTION%20STREAM" width="95%" alt="Activity graph">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=azazuki-dz&theme=github_dark" height="165" alt="Most commit language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azazuki-dz&theme=github_dark&utcOffset=7" height="165" alt="Productive time">
 </p>
 
 <p align="center">
